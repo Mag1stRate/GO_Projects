@@ -47,7 +47,7 @@ func main() {
 		if judge {
 			break
 		}
-		fmt.Println("Expense_Tracker 1.0\n1.更新支出\n2.删除支出\n3.查看支出\n4.查看总支出\n5.查看特定月份\n6.退出")
+		fmt.Println("Expense_Tracker 1.0\n1.更新支出\n2.删除支出\n3.查看支出\n4.查看总支出\n5.退出")
 		var sel int
 		fmt.Scanln(&sel)
 		switch sel {
@@ -121,8 +121,6 @@ func main() {
 			sum := src.SumViwe(fileName)
 			fmt.Printf("总支出为%f\n", sum)
 		case 5:
-			src.ScreenMonth(fileName)
-		case 6:
 			judge = true
 		}
 	}
